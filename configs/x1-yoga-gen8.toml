@@ -1,0 +1,23 @@
+# ThinkPower configuration. Units: watts and seconds.
+# Conservative starting values for this laptop; not a benchmarked tuning.
+# Firmware reports a PL1 maximum of 15 W and a current PL2 of 55 W.
+version = 1
+
+[machine]
+model = "ThinkPad X1 Yoga Gen 8"
+cpu = "13th Gen Intel(R) Core(TM) i7-1365U"
+
+[profiles.power_save]
+pl1_w = 5.0
+pl2_w = 10.0
+tau_s = 2.0
+
+[profiles.balanced]
+pl1_w = 8.0
+pl2_w = 15.0
+tau_s = 4.0
+
+[profiles.performance]
+pl1_w = 15.0
+pl2_w = 30.0
+tau_s = 8.0
